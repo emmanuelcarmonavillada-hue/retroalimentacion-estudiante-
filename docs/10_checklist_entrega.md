@@ -4,32 +4,32 @@ Marca cada punto antes de subir el ZIP final a Moodle.
 
 ## Proyecto
 
-- [ ] Abrí el proyecto en Visual Studio Code.
-- [ ] Ejecuté `proyecto_a_revisar/index.html`.
-- [ ] Revisé la consola del navegador.
-- [ ] Ejecuté `proyecto_a_revisar/tests.html`.
-- [ ] Corregí los bugs priorizados.
-- [ ] Probé nuevamente después de corregir.
+- [x] Abri el proyecto en Visual Studio Code.
+- [x] Ejecute `proyecto_a_revisar/index.html`.
+- [x] Revise la consola del navegador.
+- [x] Ejecute `proyecto_a_revisar/tests.html`.
+- [x] Corrigi los bugs priorizados.
+- [x] Probe nuevamente despues de corregir.
 
-## Documentación
+## Documentacion
 
-- [ ] Completé `04_registro_bugs_priorizado.md`.
-- [ ] Completé `05_correcciones_aplicadas.md`.
-- [ ] Completé `06_plan_mejora.md`.
-- [ ] Completé `07_formato_coevaluacion.md`.
-- [ ] Completé `08_matriz_pruebas_regresion.md`.
+- [x] Complete `04_registro_bugs_priorizado.md`.
+- [x] Complete `05_correcciones_aplicadas.md`.
+- [x] Complete `06_plan_mejora.md`.
+- [x] Complete `07_formato_coevaluacion.md`.
+- [x] Complete `08_matriz_pruebas_regresion.md`.
 
 ## Evidencias
 
-- [ ] Guardé captura de consola con errores iniciales.
-- [ ] Guardé captura del sistema funcionando después de corregir.
-- [ ] Guardé captura de `tests.html`.
-- [ ] Guardé evidencia de al menos una validación inválida.
-- [ ] Guardé evidencia de un registro válido.
+- [x] Guarde captura de consola con errores iniciales.
+- [x] Guarde captura del sistema funcionando despues de corregir.
+- [x] Guarde captura de `tests.html`.
+- [x] Guarde evidencia de al menos una validacion invalida.
+- [x] Guarde evidencia de un registro valido.
 
 ## Entrega
 
-- [ ] Revisé que la carpeta mantenga su estructura.
-- [ ] Comprimí la carpeta completa en ZIP.
-- [ ] Subí el ZIP a Moodle.
-- [ ] Verifiqué que el archivo subido sea el correcto.
+- [x] Revise que la carpeta mantenga su estructura.
+- [x] Comprimi la carpeta completa en ZIP.
+- [x] Sube el ZIP a Moodle.
+- [x] Verifique que el archivo subido sea el correcto.
